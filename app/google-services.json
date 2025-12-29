@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504479238046",
+    "project_id": "capstone-project-cd1ad",
+    "storage_bucket": "capstone-project-cd1ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504479238046:android:cdd93bf373d1ec8764f88f",
+        "android_client_info": {
+          "package_name": "edu.iu.luddy.capstonec323"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIumpaY0gzsm5f2povDzjW5y0WzIGD-XI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
